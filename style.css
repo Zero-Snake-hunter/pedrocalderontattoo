@@ -415,7 +415,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 90px;}
 .style-body h3{margin:0 0 10px;}
 .style-link{display:inline-block;margin-top:16px;color:var(--brass);text-decoration:none;font-size:0.9rem;font-weight:600;}
 .style-link:hover{color:var(--ink);}
-@media (max-width:860px){.style-card img{aspect-ratio:4/3;object-position:center 25%;}}
+@media (max-width:860px) and (min-width:641px){.style-card img{aspect-ratio:4/3;object-position:center 25%;}}
 
 /* Inicio: solo botón hacia Trabajos */
 .work-cta{padding:56px 0;text-align:center;}
@@ -490,4 +490,23 @@ footer{border-top:1px solid var(--line);padding:44px 0 90px;}
   .hero h1{font-size:clamp(2.1rem,9.5vw,2.6rem);margin:8px 0 10px;}
   .hero .hero-tag{margin:0 0 10px;}
   .hero p{font-size:1rem;margin:0 0 18px;}
+}
+
+/* ===== REVISIÓN UX · Fase 3: página más corta en celular ===== */
+@media (max-width:640px){
+  .section{padding:48px 0;}
+  .section-head{margin-bottom:24px;padding-bottom:16px;}
+  /* Estilos: tarjeta horizontal, foto a la izquierda */
+  .style-card{display:grid;grid-template-columns:112px 1fr;gap:0;padding:0;align-items:stretch;flex-direction:initial;}
+  .style-card img{width:112px;height:100%;min-height:150px;aspect-ratio:auto;object-fit:cover;object-position:center 30%;}
+  .style-body{padding:14px 16px 12px;}
+  .style-body h3{font-size:1.15rem;margin:0 0 6px;}
+  .style-card p{font-size:0.875rem;line-height:1.45;}
+  .style-link{padding:8px 0;margin-top:0;}
+  /* Reseñas: carrusel horizontal con la siguiente asomando */
+  .reviews{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;background:transparent;border:0;
+    margin:0 -28px;padding:0 28px 12px;scroll-padding:0 28px;-webkit-overflow-scrolling:touch;}
+  .review{flex:0 0 84%;scroll-snap-align:start;border:1px solid var(--line);padding:22px 20px;}
+  .review-main p{font-size:1.15rem;}
+  .review-note{margin-top:8px;}
 }
