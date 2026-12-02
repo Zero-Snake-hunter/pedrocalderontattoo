@@ -447,3 +447,27 @@ footer{border-top:1px solid var(--line);padding:44px 0 90px;}
 .work-cta{padding:72px 0;}
 .work-cta .wrap{display:flex;justify-content:center;}
 @media (max-width:520px){.btn-xl{padding:20px 32px;font-size:1.1rem;}}
+
+/* ===== REVISIÓN UX · Fase 1: toques, lectura y accesibilidad (sin cambiar el aspecto) ===== */
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-weight:600;text-decoration:none;}
+.skip:focus{top:10px;}
+/* áreas de toque de 44 px sin agrandar lo visible */
+.nav-text-links a{padding:12px 4px;}
+.style-link{padding:12px 0;margin-top:4px;}
+.foot-links a,.foot-links{align-items:center;}
+.foot-links a{display:inline-flex;min-height:44px;align-items:center;}
+.car-ctrl button{position:relative;}
+.car-ctrl button::before{content:"";position:absolute;inset:-8px;}
+.car-dots button{min-width:24px;height:24px;}
+.car-dots button::before{inset:-10px 0;}
+.btn-sm-top{margin-top:14px;}
+/* textos pequeños: mínimo legible */
+.wordmark span{font-size:0.72rem;}
+.stat span{font-size:0.8125rem;}
+.review-note,.gallery-note{font-size:0.875rem;}
+.g-item .cap{font-size:0.8rem;}
+.vid-ph{font-size:0.7rem;}
+@media (max-width:640px){.vid b{font-size:0.8rem;}}
+.icon-link{position:relative;}
+.icon-link::before{content:"";position:absolute;inset:-4px;}
+.btn{min-height:44px;}

@@ -136,6 +136,8 @@
 </head>
 <body>
 
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
 <header>
   <div class="wrap">
     <nav>
@@ -151,13 +153,13 @@
         <a class="icon-link tiktok" href="https://www.tiktok.com/@pedrocalderontattoo" target="_blank" rel="noopener" aria-label="TikTok">
           <svg viewBox="0 0 24 24"><path d="M14 4v10.2a3 3 0 1 1-2.4-2.94V9.2A5 5 0 1 0 16 14V8.6a6 6 0 0 0 3 .8V7.3a4 4 0 0 1-2.6-1.3A4 4 0 0 1 15.4 4H14z"/></svg>
         </a>
-        <a class="btn ghost" href="#agendar" style="padding:10px 18px;font-size:0.85rem;">Agendar</a>
+        <a class="btn ghost" href="#agendar" style="padding:10px 18px;font-size:0.9rem;">Agendar</a>
       </div>
     </nav>
   </div>
 </header>
 
-<main>
+<main id="contenido">
 
 <section class="hero">
   <div class="wrap hero-grid">
@@ -221,7 +223,8 @@
         </div>
       </article>
     </div>
-    <p class="style-note">¿No sabes cuál estilo te conviene? <a href="https://wa.me/524491995049?text=Hola%20Pedro%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20agendar%20una%20cita" target="_blank" rel="noopener">Cuéntale tu idea por WhatsApp</a> y te orienta.</p>
+    <p class="style-note">¿No sabes cuál estilo te conviene? Cuéntale tu idea y te orienta.</p>
+    <a class="btn btn-sm-top" href="https://wa.me/524491995049?text=Hola%20Pedro%2C%20vi%20tu%20p%C3%A1gina%20y%20quiero%20agendar%20una%20cita" target="_blank" rel="noopener">Cuéntale tu idea por WhatsApp</a>
   </div>
 </section>
 
@@ -420,7 +423,7 @@
       var f = document.createElement('figure');
       f.className = 'slide';
       f.setAttribute('aria-hidden', 'true');
-      f.innerHTML = '<img src="' + esc(it.file) + '" alt="' + esc(it.alt) + '" decoding="async">' +
+      f.innerHTML = '<img src="' + esc(it.file) + '" alt="' + esc(it.alt) + '"' + (it.w && it.h ? ' width="' + it.w + '" height="' + it.h + '"' : '') + ' decoding="async">' +
         (it.caption ? '<figcaption>' + esc(it.caption) + '</figcaption>' : '');
       stage.insertBefore(f, ctrl);
       slides.push(f);
@@ -487,7 +490,7 @@
       if (!ok.length) return;                // si no hay enlaces, se quedan los 3 marcadores
       document.getElementById('vids').innerHTML = ok.map(function (v) {
         var thumb = v.thumb
-          ? '<img src="' + esc(v.thumb) + '" alt="' + esc(v.alt || v.title || 'Video de proceso en TikTok') + '" loading="lazy" decoding="async">'
+          ? '<img src="' + esc(v.thumb) + '" alt="' + esc(v.alt || v.title || 'Video de proceso en TikTok') + '" width="500" height="840" loading="lazy" decoding="async">'
           : '<span class="vid-ph">TikTok</span>';
         return '<a class="vid" href="' + esc(v.url) + '" target="_blank" rel="noopener">' + thumb +
           '<span class="play" aria-hidden="true">▶</span><b>' + esc(v.title || 'Ver en TikTok') + '</b></a>';
