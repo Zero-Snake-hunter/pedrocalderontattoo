@@ -471,3 +471,23 @@ footer{border-top:1px solid var(--line);padding:44px 0 90px;}
 .icon-link{position:relative;}
 .icon-link::before{content:"";position:absolute;inset:-4px;}
 .btn{min-height:44px;}
+/* Fase 2 · menú compacto en celular */
+@media (max-width:640px){
+  nav{padding:10px 0 4px;gap:0 10px;}
+  .nav-links{display:contents;}
+  .wordmark{order:1;margin-right:auto;}
+  .icon-link.ig{order:2;}
+  .icon-link.tiktok{order:3;}
+  .nav-text-links{order:4;flex-basis:100%;gap:18px;margin-top:2px;}
+  .nav-links .btn.ghost{display:none;}
+  .wordmark span{letter-spacing:0.16em;}
+}
+/* Opción A · foto más baja, título y botón justo debajo */
+@media (max-width:860px){
+  .hero{padding:18px 0 40px;}
+  .hero-grid{gap:20px;}
+  .hero-art{aspect-ratio:auto;height:34svh;min-height:230px;max-height:340px;transform:rotate(0.6deg);}
+  .hero h1{font-size:clamp(2.1rem,9.5vw,2.6rem);margin:8px 0 10px;}
+  .hero .hero-tag{margin:0 0 10px;}
+  .hero p{font-size:1rem;margin:0 0 18px;}
+}
