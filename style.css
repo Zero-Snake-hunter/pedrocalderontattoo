@@ -534,3 +534,14 @@ body::before{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;op
 @media (prefers-reduced-motion:reduce){body::before{opacity:.07;}}
 
 @media (max-width:640px){.reviews{background:transparent;}}
+
+/* Ajuste posterior a la publicación: en celular el botón flotante no debe tapar el botón principal del inicio */
+@media (max-width:860px){
+  .hero{padding:12px 0 36px;}
+  .hero-grid{gap:14px;}
+  .hero-art{height:27svh;min-height:190px;border-width:9px;border-bottom-width:30px;}
+  .hero h1{margin:4px 0 6px;}
+  .hero .hero-tag{margin:0 0 6px;}
+  .hero p{margin:0 0 14px;}
+  .hero-cta .btn{padding-top:11px;padding-bottom:11px;}
+}
